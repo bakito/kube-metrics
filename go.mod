@@ -10,9 +10,9 @@ require (
 	golang.org/x/text v0.45.0
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
-	k8s.io/cli-runtime v0.37.4
+	k8s.io/cli-runtime v0.38.0
 	k8s.io/client-go v0.38.0
-	k8s.io/metrics v0.37.4
+	k8s.io/metrics v0.38.0
 	sigs.k8s.io/controller-runtime v0.25.3
 )
 
@@ -81,8 +81,8 @@ require (
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 // indirect
 	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd // indirect
 	sigs.k8s.io/json v0.0.0-20260909141634-11ed52e25bc5 // indirect
-	sigs.k8s.io/kustomize/api v0.21.1 // indirect
-	sigs.k8s.io/kustomize/kyaml v0.21.1 // indirect
+	sigs.k8s.io/kustomize/api v0.21.3 // indirect
+	sigs.k8s.io/kustomize/kyaml v0.21.3 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
