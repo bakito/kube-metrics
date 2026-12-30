@@ -36,6 +36,12 @@ type nodeModel struct {
 	isFocused        bool
 }
 
+func init() {
+	cmd := nodesCmd()
+	rootCmd.AddCommand(cmd)
+	cmd.PersistentFlags().DurationVar(&interval, "interval", time.Second, "The interval in seconds to fetch metrics.")
+}
+
 func nodesCmd() *cobra.Command {
 	return &cobra.Command{
 		Use:   "node [<node-name>]",
@@ -54,12 +60,6 @@ func nodesCmd() *cobra.Command {
 			return runNodeMetrics(nodeName, c, dc)
 		},
 	}
-}
-
-func init() {
-	cmd := nodesCmd()
-	rootCmd.AddCommand(cmd)
-	cmd.PersistentFlags().DurationVar(&interval, "interval", time.Second, "The interval in seconds to fetch metrics.")
 }
 
 func (m nodeModel) Init() tea.Cmd {
@@ -169,7 +169,7 @@ func (m nodeModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	return m, nil
 }
 
-func (m nodeModel) getCols() int {
+func (nodeModel) getCols() int {
 	return 1
 }
 

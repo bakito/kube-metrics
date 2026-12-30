@@ -77,7 +77,7 @@ func joinVertical(rows ...string) string {
 	return lipgloss.JoinVertical(lipgloss.Left, rows...)
 }
 
-func RenderInfoBox(nbrPrinter *message.Printer, title, color string, stats [][2]string) string {
+func RenderInfoBox(_ *message.Printer, title, color string, stats [][2]string) string {
 	titleStyle := lipgloss.NewStyle().
 		Foreground(lipgloss.Color(color)).
 		Bold(true)
@@ -132,7 +132,7 @@ func newStreamlineChart(
 	c.YLabelFormatter = func(_ int, v float64) string {
 		return nbrPrinter.Sprint(yFormat(v))
 	}
-	c.XLabelFormatter = func(_ int, v float64) string { return "" }
+	c.XLabelFormatter = func(_ int, _ float64) string { return "" }
 	c.SetStyles(runes.ArcLineStyle, chartStyle)
 	return c
 }
@@ -165,7 +165,7 @@ func (g *ChartGroup) DrawAll() {
 	g.Mem.DrawAll()
 }
 
-func (g *ChartGroup) Render(width int, color, groupTitle, cpuTitle, memTitle string, selected bool) string {
+func (g *ChartGroup) Render(_ int, color, groupTitle, cpuTitle, memTitle string, selected bool) string {
 	border := lipgloss.RoundedBorder()
 	if selected {
 		border = lipgloss.ThickBorder()
