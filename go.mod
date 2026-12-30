@@ -3,7 +3,7 @@ module github.com/bakito/kube-metrics
 go 1.27.5
 
 require (
-	charm.land/bubbletea/v2 v2.3.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/NimbleMarkets/ntcharts/v2 v2.11.0
 	github.com/spf13/cobra v1.10.2
