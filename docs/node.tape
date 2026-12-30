@@ -8,6 +8,6 @@ Set FontSize 12
 Set Width 1200
 Set Height 900
 
-Type "kube-metrics node k3s" Sleep 500ms Enter
+Type "kube-metrics node k3s" Sleep 750ms Enter
 
 Sleep 45s

@@ -8,7 +8,7 @@ Set FontSize 12
 Set Width 1200
 Set Height 900
 
-Type "kube-metrics pod two-container-memory-demo -n default" Sleep 500ms Enter
+Type "kube-metrics pod two-container-memory-demo -n default" Sleep 750ms Enter
 
 Sleep 10s
 
