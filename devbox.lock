@@ -1,6 +1,103 @@
 {
   "lockfile_version": "1",
   "packages": {
+    "bashInteractive@latest": {
+      "last_modified": "2026-12-29T14:48:51Z",
+      "resolved": "github:NixOS/nixpkgs/6c59ec34264d197018d9025e28ee7dbfca99c74b#bashInteractive",
+      "source": "devbox-search",
+      "version": "5.3p20",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/pzchk0lrvidj26hlwiw5h5dxnpyl24y1-bash-interactive-5.3p20",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/gnkx0zspgv9gg95p2hr037bj68v6j0d6-bash-interactive-5.3p20-man",
+              "default": true
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/yxfvyfhj1n1h3yx0bdxvr59gcldlrsdj-bash-interactive-5.3p20-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/fwm5bd7drxqfya8wsg2rzw62kj10driw-bash-interactive-5.3p20-doc"
+            },
+            {
+              "name": "info",
+              "path": "/nix/store/71kbgdn7x1j5vy2q5xpnqvpwhg0grk10-bash-interactive-5.3p20-info"
+            }
+          ],
+          "store_path": "/nix/store/pzchk0lrvidj26hlwiw5h5dxnpyl24y1-bash-interactive-5.3p20"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/agdkpdacva0dxapp806dnxdr8ag5g4gy-bash-interactive-5.3p20",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/zlqjygagyki03lyql26rqlqf120mzqbw-bash-interactive-5.3p20-man",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/x4x2f3fsaf8r1my6nb4bj4xnf2lqwcc2-bash-interactive-5.3p20-debug"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/i92q20zprk7kqih93ij1k2v0g3hbn4g4-bash-interactive-5.3p20-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/vs4jrbkk4id3hqxwaklr940gxz2riqnw-bash-interactive-5.3p20-doc"
+            },
+            {
+              "name": "info",
+              "path": "/nix/store/p5i8vrfhsqkv9m97z1558ggwbb5sa5mn-bash-interactive-5.3p20-info"
+            }
+          ],
+          "store_path": "/nix/store/agdkpdacva0dxapp806dnxdr8ag5g4gy-bash-interactive-5.3p20"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/iwfhqgvk71insygdpcq3585qbwz355a8-bash-interactive-5.3p20",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/l3l9xns7jivmvw252nik16vm0dzxrqa6-bash-interactive-5.3p20-man",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/19n8brcxx9qfqx50xx4hdq3gh2ydmga4-bash-interactive-5.3p20-debug"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/wy9zc5lf48zk41ibalfax9h3nn72shp9-bash-interactive-5.3p20-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/028wfzkrz18krx4klr77snz2f2adsr8q-bash-interactive-5.3p20-doc"
+            },
+            {
+              "name": "info",
+              "path": "/nix/store/v2ray9wf0z4qc6zjmcpdill9p386hsws-bash-interactive-5.3p20-info"
+            }
+          ],
+          "store_path": "/nix/store/iwfhqgvk71insygdpcq3585qbwz355a8-bash-interactive-5.3p20"
+        }
+      }
+    },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
       "last_modified": "2026-12-17T07:46:21Z",
       "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575?lastModified=1797493581&narHash=sha256-HMxPvn%2BE8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A%3D"

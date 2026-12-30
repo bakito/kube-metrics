@@ -1,8 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.23.1/.schema/devbox.schema.json",
   "packages": {
-    "vhs":     "2.0.1",
-    "gnumake": "4.4.1",
-    "kubectl": "1.37.4"
+    "vhs":             "2.0.1",
+    "gnumake":         "4.4.1",
+    "kubectl":         "1.37.4",
+    "bashInteractive": "latest"
   }
 }
