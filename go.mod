@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	charm.land/bubbletea/v2 v2.3.0
 	charm.land/lipgloss/v2 v2.1.1
-	github.com/NimbleMarkets/ntcharts/v2 v2.10.0
+	github.com/NimbleMarkets/ntcharts/v2 v2.11.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/text v0.45.0
 	k8s.io/api v0.37.4
