@@ -32,15 +32,6 @@ var (
 	}
 )
 
-// Execute adds all child commands to the root command and sets flags appropriately.
-// This is called by main.main(). It only needs to happen once to the rootCmd.
-func Execute() {
-	if err := rootCmd.Execute(); err != nil {
-		_, _ = fmt.Println(err)
-		os.Exit(1)
-	}
-}
-
 func init() {
 	rootCmd.SetOut(os.Stdout)
 	utilruntime.Must(corev1.AddToScheme(scheme))
@@ -50,6 +41,15 @@ func init() {
 		"If present, the namespace scope for this CLI request. Otherwise the cube context namespace is used.")
 	rootCmd.PersistentFlags().StringVar(&kubeContext, "context", "", "The name of the kubeconfig context to use")
 	rootCmd.PersistentFlags().StringVar(&nbrFormatLanguage, "nfl", "de-CH", "the number format language to be used.")
+}
+
+// Execute adds all child commands to the root command and sets flags appropriately.
+// This is called by main.main(). It only needs to happen once to the rootCmd.
+func Execute() {
+	if err := rootCmd.Execute(); err != nil {
+		_, _ = fmt.Println(err)
+		os.Exit(1)
+	}
 }
 
 // get a k8s client and default namespace.

@@ -44,6 +44,16 @@ type podModel struct {
 	isFocused          bool
 }
 
+func init() {
+	cmd := podCmd()
+	rootCmd.AddCommand(cmd)
+
+	cmd.PersistentFlags().StringVar(&containerName, "container", "", "A container name to show")
+	cmd.PersistentFlags().DurationVar(&interval, "interval", time.Second, "The interval in seconds to fetch metrics.")
+	cmd.PersistentFlags().
+		StringVarP(&selector, "selector", "l", "", "Selector (label query) to filter on, supports '=', '==', '!=', 'in', 'notin'.(e.g. -l key1=value1,key2=value2,key3 in (value3)). Matching objects must satisfy all of the specified label constraints.")
+}
+
 func podCmd() *cobra.Command {
 	return &cobra.Command{
 		Use:   "pod [<pod-name>]",
@@ -67,16 +77,6 @@ func podCmd() *cobra.Command {
 			return runPodMetrics(ns, podName, c, dc)
 		},
 	}
-}
-
-func init() {
-	cmd := podCmd()
-	rootCmd.AddCommand(cmd)
-
-	cmd.PersistentFlags().StringVar(&containerName, "container", "", "A container name to show")
-	cmd.PersistentFlags().DurationVar(&interval, "interval", time.Second, "The interval in seconds to fetch metrics.")
-	cmd.PersistentFlags().
-		StringVarP(&selector, "selector", "l", "", "Selector (label query) to filter on, supports '=', '==', '!=', 'in', 'notin'.(e.g. -l key1=value1,key2=value2,key3 in (value3)). Matching objects must satisfy all of the specified label constraints.")
 }
 
 func (m podModel) Init() tea.Cmd {
@@ -179,7 +179,7 @@ func (m podModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	return m, nil
 }
 
-func (m podModel) getCols() int {
+func (podModel) getCols() int {
 	return 1
 }
 
